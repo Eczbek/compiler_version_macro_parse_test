@@ -1,0 +1,3 @@
+// https://github.com/trapexit/3do-devkit/blob/ecf1a3044b796dd4ca87dbe43d9b92312a908fa4/README.md
+#define VERSION_NORCROFT_C_MAJOR 0
+#define VERSION_NORCROFT_C_MINOR 61

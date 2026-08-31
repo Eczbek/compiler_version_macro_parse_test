@@ -1,0 +1,3 @@
+// https://groups.google.com/g/comp.sys.acorn.programmer/c/pmWMsSDebpA
+#define VERSION_NORCROFT_C_MAJOR 5
+#define VERSION_NORCROFT_C_MINOR 6

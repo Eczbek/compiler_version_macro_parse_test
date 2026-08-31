@@ -1,0 +1,3 @@
+// https://netlib.org/performance/html/fhourstone.notes.html
+#define VERSION_NORCROFT_C_MAJOR 4
+#define VERSION_NORCROFT_C_MINOR 0
